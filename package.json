@@ -1,0 +1,39 @@
+{
+  "name": "trumbowyg-plandalf",
+  "type": "module",
+  "version": "1.0.0",
+  "author": "Plandalf",
+  "license": "MIT",
+  "description": "Buy buttons, inline Checkouts and Deadline timers for Trumbowyg",
+  "keywords": [
+    "trumbowyg",
+    "module",
+    "plandalf"
+  ],
+  "repository": "github:plandalf/trumbowyg-plandalf",
+  "files": [
+    "index.js",
+    "shared.js",
+    "server.js",
+    "shop.mjs",
+    "logo.png",
+    "CHANGELOG.md",
+    "dialog.js",
+    "trumbowyg.plandalf.js"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./server": "./server.js",
+    "./settings": "./shop.mjs"
+  },
+  "dependencies": {
+    "parse5": "^7.3.0"
+  },
+  "peerDependencies": {
+    "trumbowyg": "^2.31.0",
+    "jquery": "^3.0.0"
+  },
+  "scripts": {
+    "test": "bash check.sh"
+  }
+}
